@@ -20,6 +20,8 @@ jobs:
       REMOTE_DIR: www/site-messor
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # historique complet : dates <lastmod> du plan de site
 
       - uses: actions/setup-node@v5
         with:
